@@ -5,7 +5,7 @@
   "main": "WikitudePlugin.js",
   "dependencies": {
     "com.wikitude.phonegap.wikitudeplugin": "^8.7.0",
-    "cordova-ios": "^4.5.3"
+    "cordova-ios": "^8.0.0"
   },
   "devDependencies": {},
   "scripts": {
